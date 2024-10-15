@@ -25,6 +25,18 @@ Een goede code met een `<li>` element zou er als volgt uit zien;
 - `h3`
 - `h3`
 
+De HTML-elementen <h1> tot <h6> hebben zes niveaus. <h1> is het hoogste sectieniveau en <h6> is het laagste. Een goede HTML code begint met h1 en gaat zo omlaag.
+
+# Handmatige test
+
+TAB:
+- De elementen worden niet gefocust als je er met tab langsgaat
+- De precieze volgorde in de HTML code wordt niet gevolgd
+
+SCREENREADER
+- Alleen de titel van de pagina en de menubalk worden voorgelezen
+- Niet de volledige navbar wordt gelezen
+- De rest van de pagina wordt niet gelezen
 
 
 
@@ -43,6 +55,7 @@ Een goede code met een `<li>` element zou er als volgt uit zien;
 - Li-element: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/li
 - Aria-label: https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Attributes/aria-label
 - Button accessibility: https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Attributes/aria-label
+- H-tags in HTML: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/Heading_Elements
 
 
 
