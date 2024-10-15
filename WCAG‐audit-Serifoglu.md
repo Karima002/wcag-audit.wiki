@@ -14,8 +14,11 @@ Buttons moeten altijd een toegankelijke naam hebben. Voor de meeste knoppen zal 
 
 Het `<li>` HTML-element wordt gebruikt om een item in een lijst weer te geven. Het moet zich bevinden binnen een parent: een geordende lijst `<ol>`, een ongeordende lijst `<ul>`, of een menu `<menu>`. 
 
-Een goede code met een `<li>` element zou er als volgt uit zien;
-
+Een goede code met een `<li>` element zou er als volgt uit zien;  
+`<ul>`  
+   `<li>Neil Armstrong</li>`  
+   `<li>Alan Bean</li>`  
+`</ul>`
 
 ### Heading elements are not in a sequentially-descending order
 - `h5`
@@ -36,26 +39,10 @@ Een goede code met een `<li>` element zou er als volgt uit zien;
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # Bronnen
 - Li-element: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/li
-- aria-label: https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Attributes/aria-label
-- button accessibility: https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Attributes/aria-label
+- Aria-label: https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Attributes/aria-label
+- Button accessibility: https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Attributes/aria-label
 
 
 
