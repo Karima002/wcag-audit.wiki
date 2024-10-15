@@ -25,7 +25,7 @@ Een goede code met een `<li>` element zou er als volgt uit zien;
 - `h3`
 - `h3`
 
-De HTML-elementen <h1> tot <h6> hebben zes niveaus. <h1> is het hoogste sectieniveau en <h6> is het laagste. Een goede HTML code begint met h1 en gaat zo omlaag.
+De HTML-elementen `h1` tot `<h6>` hebben zes niveaus. `<h1>`is het hoogste sectieniveau en `<h6>` is het laagste. Een goede HTML code begint met h1 en gaat zo omlaag.
 
 # Handmatige test
 
