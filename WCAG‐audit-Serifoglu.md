@@ -38,6 +38,8 @@ SCREENREADER
 - Niet de volledige navbar wordt gelezen
 - De rest van de pagina wordt niet gelezen
 
+INTERACTIEVE ELEMENTEN
+De interactieve elementen werken goed als je met je muis of touch werkt. De elementen worden alleen niet gefocust als je met tab werkt
 
 
 
